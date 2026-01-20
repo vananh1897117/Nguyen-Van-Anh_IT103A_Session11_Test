@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.header {
+    background-color: #C0392B;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    position: sticky;
+    top: 0;
+}
+
+.heading-2 {
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.nav-link {
+    display: flex;
+    gap: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+
+footer {
+    background-color: #2C2C2C;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: ;
+}
+
