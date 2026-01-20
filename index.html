@@ -1,52 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quán Phở Nhỏ</title>
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <header class="header">
-        <h2 class="heading-2">PHỞ NHÀ</h2>
-        <nav class="nav-link">
-            <a href="">Trang chủ</a>
-            <a href="">Thực đơn</a>
-            <a href="">Liên hệ</a>
-        </nav>
-        
-    </header>
-    <main class="main">
-        <div class="intro">
-            <h2>Phở Ngon - Chuẩn Vị Hà Nội</h2>
-            <p>Nước dùng hầm từ xương bò tươi trong 10 tiếng</p>
-            <p>Thịt bò mềm, bánh phở dai ngon</p>
-            <p>Mở cửa từ  6h sáng mỗi ngày</p>
+
+  <header>
+    <div class="header-container">
+      <div class="logo">PHỞ NHÀ</div>
+      <nav>
+        <ul>
+          <li><a href="#intro">Trang chủ</a></li>
+          <li><a href="#menu-1">Thực đơn</a></li>
+          <li><a href="#address">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="intro" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1>Phở Ngon - Chuẩn Vị Hà Nội</h1>
+        <p>Nước dùng hầm từ xương bò tươi trong 10 tiếng<br>
+           Thịt bò mềm, bánh phở dai ngon<br>
+           Mở cửa từ 6h sáng mỗi ngày</p>
+      </div>
+      <div class="hero-img">
+        <img src="Bát phở.png" alt="Bát phở">
+      </div>
+    </div>
+  </section>
+
+  <section id="menu-1" class="menu">
+    <div class="menu-container">
+      <h2>Thực Đơn</h2>
+
+      <div class="menu-items">
+        <div class="card">
+          <img src="Phở bò.png" alt="Phở bò">
+          <div class="info">
+            <h3>Phở Bò Tái</h3>
+            <div class="price">55.000đ</div>
+          </div>
         </div>
-        <img src="Bát phở.png" alt="">
-        <h3>Thực đơn</h3>
-        <div>
-            <div>
-                <img src="Phở bò.png" alt="">
-                <p>Phở Bò Tái</p>
-                <p>55.000đ</p>
-            </div>
-            <div>
-                <img src="Phở gà.png" alt="">
-                <p>Phở Gà</p>
-                <p>50.000đ</p>
-            </div>
-            <div>
-                <img src="Phở đặc biệt.png" alt="">
-                <p>Phở Đặc Biệt</p>
-                <p>68.000đ</p>
-            </div>
+
+        <div class="card">
+          <img src="Phở gà.png" alt="Phở gà">
+          <div class="info">
+            <h3>Phở Gà</h3>
+            <div class="price">50.000đ</div>
+          </div>
         </div>
-    </main>
-    <footer>
-        <p>Quán Phở Nhà</p>
-        <p>123 Đường Giải Phóng, Hà Nội</p>
-        <p>0904 123 456</p>
-    </footer>
+
+        <div class="card">
+          <img src="Phở đặc biệt.png" alt="Phở đặc biệt">
+          <div class="info">
+            <h3>Phở Đặc Biệt</h3>
+            <div class="price">68.000đ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="address">
+    <p>Quán Phở Nhà • 123 Đường Giải Phóng, Hà Nội • 0904 123 456</p>
+  </footer>
+
 </body>
 </html>
